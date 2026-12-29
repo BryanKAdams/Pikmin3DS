@@ -1,0 +1,22 @@
+# This repository holds guides only. Builds go in GitHub Releases, never in git.
+*.iso
+*.gcm
+*.rvz
+*.nds
+*.cia
+*.cxi
+*.3dsx
+*.elf
+*.zip
+*.7z
+*.arc
+*.szs
+*.sav
+*.gci
+*.cdc
+*.key
+*.pem
+__pycache__/
+*.pyc
+build/
+dist/
