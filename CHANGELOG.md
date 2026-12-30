@@ -1,8 +1,9 @@
 # Changelog
 
-## 0.1.0-beta.1 (proposed, unpublished)
+## 0.1.0-beta.1 (experimental beta)
 - Standalone native PICA200 Story candidate linked to SDK 0.2.0 native-v2.
+- Independently authored enum translations in renderer and model adapters; 80/80 semantic comparisons against original outputs pass. No legacy GX adapter introduced.
 - Original game media loaded from the user's full USA revision 1 image.
 - Lower-screen squad, swarm, radar and settings; save history and remapping.
 - Independent portable setup script validates exact media and code-only CIA before copying; safeguards existing saves and rejects mismatched existing outputs.
-- Asset screening passed for this candidate. Emulator and physical validation and rights clearance are still open. No public release or download yet.
+- Asset screening passed for the exact current candidate. The final linked QA build completed ordinary Day 1-to-Day 2 gameplay, save and cold reload, plus a 100-Pikmin Forest stereo fixture. The separate exact stock player passed 30 seconds of isolated bootstrap/DSP/GPU shader-cache smoke, without unexpected critical diagnostics; input and pixels were not confirmed. No current physical-device or complete campaign validation.
