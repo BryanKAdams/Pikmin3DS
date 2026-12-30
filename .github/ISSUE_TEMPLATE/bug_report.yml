@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible issue with Pikmin 3DS
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach game images, assets, music, firmware, keys, private builds or saves. Remove personal details from logs and screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Exact build version
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device or emulator and version
+    validations:
+      required: true
+  - type: dropdown
+    id: display
+    attributes:
+      label: Display mode
+      options:
+        - Standard
+        - Wide
+        - Stereo 3D
+        - Unknown or other
+    validations:
+      required: true
+  - type: input
+    id: area
+    attributes:
+      label: Area / day / scene
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce, expected behavior and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence (optional)
