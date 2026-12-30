@@ -6,7 +6,7 @@ Experimental beta: download the Setup ZIP from the [v0.1.0-beta.1 release](https
 
 | File | SHA-256 |
 | --- | --- |
-| [Pikmin3DS-Setup-0.1.0-beta.1.zip](https://github.com/BryanKAdams/Pikmin3DS/releases/download/v0.1.0-beta.1/Pikmin3DS-Setup-0.1.0-beta.1.zip) | `a4e2f500499ca4a89187014c34af066ce6adb4858820aa7d91ccff96798b3eb6` |
+| [Pikmin3DS-Setup-0.1.0-beta.1.zip](https://github.com/BryanKAdams/Pikmin3DS/releases/download/v0.1.0-beta.1/Pikmin3DS-Setup-0.1.0-beta.1.zip) | `404e9381c42330a5977bf231d945a30e059449f093caad8bf749bc2e8e00101d` |
 | [Pikmin3DS-0.1.0-beta.1.cia](https://github.com/BryanKAdams/Pikmin3DS/releases/download/v0.1.0-beta.1/Pikmin3DS-0.1.0-beta.1.cia) | `83b24f34f91260771eabe4afc98c97901c7fa6f5414bf9bae18cc4944f574517` |
 
 ## Requirements
@@ -31,7 +31,7 @@ Extract the Setup ZIP to a new folder and keep its CIA next to `setup.py`.
    ```
 3. Check the exact output paths and confirm. Setup verifies both input files and every copied output by SHA-256. It refuses a mismatched existing file instead of overwriting it; move any old image or installer yourself only after backing it up. Existing saves, settings and DSP are untouched.
 4. On the prepared SD, the disc belongs at `3ds/pikmin/game.iso` and the stock CIA at `cias/Pikmin3DS-0.1.0-beta.1.cia`. Keep a valid DSP component at `3ds/dspfirm.cdc` if you want sound.
-5. Safely eject the SD and install the CIA using your console's existing homebrew title installer. This application uses title ID `000400000F426300` and replaces any title with that ID, including First Landing. Confirm your backups before installation.
+5. Safely eject the SD and install the CIA using your console's existing homebrew title installer. This application intentionally uses title ID `000400000F426300` and replaces any title with that ID, including First Landing. Before updating, back up `3ds/pikmin/saves/` and `3ds/pikmin/options.bin`. Setup refuses a differing existing `3ds/pikmin/game.iso`; do not delete or overwrite it without a backup. Current linked QA cold-reloaded its own newly created Day 2 save, not a migrated older First Landing save; old progression migration is not verified. Confirm your backups before installation.
 6. Open Pikmin 3DS. Press Start, then use Circle Pad, A and B to navigate. Use normal save prompts at sunset. Never power off while saving.
 
 ## Controls
