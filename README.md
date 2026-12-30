@@ -6,6 +6,12 @@
 
 [Installation guide](docs/GUIDE.md) | [Testing](docs/TESTING.md) | [Discord](https://discord.gg/WD84X5wzyX)
 
+## Animated First Landing HOME banner preview
+
+![Spinning Olimar and Pikmin on the custom First Landing HOME menu banner](docs/media/Pikmin3DS-FirstLanding-HOME-preview.gif)
+
+[Watch the silent 12-second video](https://github.com/BryanKAdams/Pikmin3DS/releases/download/v0.1.0-beta.1/Pikmin3DS-FirstLanding-HOME-preview.mp4). This is a PC-rendered preview of the custom animated HOME banner from Bryan's separate private First Landing CIA, not physical-console footage. The stock public beta CIA remains asset-free with its generic HOME banner; this optional showcase is video only, not installable artwork or game data.
+
 ## Features and scope
 - Start from the original title, select a file, play Story and save at sunset.
 - Original area maps and game media loaded from a disc image supplied by the player.
