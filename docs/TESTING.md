@@ -1,5 +1,14 @@
 # Verification status
 
+## v0.1.0-beta.2 pellet regression
+- Separate linked Azahar QA images reproduced the invisible numbered pellet and then restored its actual appearance on the ground and when carried by Pikmin. Both normal Day 1 inputs complete delivery to the Onion and three plucked Pikmin. 58 control and 60 corrected native frame checks; zero invalid checks/native runtime faults; clean shutdown. This is QA-image evidence, not exact stock-player gameplay or physical hardware.
+- Scoped alpha identity fix preserves original material texture, animated color and depth. All eight material records across the four original numbered models match the narrow signature. Synthetic host test passed 2,047 signed source-alpha values and 12 rejection cases.
+- Stock non-scripted CIA is 2,912,704 bytes, SHA-256 `221d4141e627b1159dd4efb1ece2e09025acba7b59061ebb6c0025429fed73e7`; same four SDK 0.2.0 native-v2 archives, no legacy GX, no test-driver symbols. Same title ID, uncompressed code, `.code`/banner/icon only, no RomFS, identical HOME icon and banner to beta.1. Fresh exact CIA scan found zero matches across 3,472 complete disc files; 1,002 BTI entries (407 unique files and image payloads); the sequence index, card images/palettes and six particle fields. This is a scoped byte audit, not a legal guarantee.
+- Setup dry-run and actual new CIA transfer and repeat on a private mock SD confirmed matching source and output SHA, unchanged existing ISO and synthetic saves/options. Same-sized prior CIA with mismatched SHA refused unchanged. No forced migration or physical SD used. macOS/Linux instructions not independently exercised.
+- Exact non-scripted stock player passed a bounded 30-second isolated Azahar bootstrap, with DSP HLE initialization and newly generated GPU shader cache; expected fresh-profile and emulator service diagnostics only, no critical diagnostics. Stock gameplay input/pixels and physical hardware were not tested.
+
+## Prior beta.1 evidence
+
 **Experimental beta.** This page distinguishes validation of the current candidate from previous development evidence.
 
 ## Release candidate evidence
